@@ -1,7 +1,11 @@
 # LocalTutor
 
 A local AI tutoring chatbot powered by [Ollama](https://ollama.com). Uses the `qwen3.5` model with adjusted temperature for math/STEM topics vs general conversation.
-
+## NOTES --- VERY VERY IMPORTANT
+- Unfinished, it will have a gui
+- Plans to be done pre 2027
+- Variable model download will be implemented
+  
 ## Prerequisites
 
 - Python 3.10+
